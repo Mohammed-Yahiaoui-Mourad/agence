@@ -1,0 +1,6 @@
+{
+  "name": "Digital Agency Website",
+  "description": "A modern, premium, responsive digital agency website supporting French, Arabic, and English, designed with a clean dark theme, glassmorphism, and interactive features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
