@@ -7,14 +7,13 @@ export default function Contact() {
   const { language, isDark } = useLanguageTheme();
   const t = translations[language];
 
-  // Beautiful curated communication channels of moryase
+  // Beautiful curated communication channels of Devhouse
   const channels = [
     {
       id: 'instagram',
       name: 'Instagram',
-      subtitle: language === 'ar' ? 'تابعنا وتواصل معنا عبر إنستغرام' : language === 'fr' ? 'Rejoignez-nous sur Instagram' : 'Follow & chat with us on Instagram',
-      value: '@mourad_med_yahiaoui',
-      href: 'https://www.instagram.com/mourad_med_yahiaoui?igsh=YzljYTk1ODg3Zg==',
+      subtitle: language === 'ar' ? 'غير متوفر حاليا على إنستغرام' : language === 'fr' ? 'Compte Instagram non disponible' : 'Instagram currently unavailable',
+      value: language === 'ar' ? 'غير متاح' : language === 'fr' ? 'Non disponible' : 'Unavailable',
       icon: Instagram,
       gradient: 'from-pink-500 via-red-500 to-yellow-500',
       textColor: 'text-pink-500',
@@ -24,9 +23,8 @@ export default function Contact() {
     {
       id: 'whatsapp',
       name: 'WhatsApp',
-      subtitle: language === 'ar' ? 'دردشة فورية ومباشرة عبر واتساب' : language === 'fr' ? 'Discuter en direct sur WhatsApp' : 'Direct instant chat on WhatsApp',
-      value: language === 'ar' ? 'مراسلة سريعة' : language === 'fr' ? 'Message instantané' : 'Instant message',
-      href: 'https://wa.me/213600000000', // Algerian country code placeholder of moryase
+      subtitle: language === 'ar' ? 'غير متوفر حاليا على واتساب' : language === 'fr' ? 'Compte WhatsApp non disponible' : 'WhatsApp currently unavailable',
+      value: language === 'ar' ? 'غير متاح' : language === 'fr' ? 'Non disponible' : 'Unavailable',
       icon: MessageCircle,
       gradient: 'from-emerald-600 to-teal-500',
       textColor: 'text-emerald-500',
@@ -36,9 +34,8 @@ export default function Contact() {
     {
       id: 'facebook',
       name: 'Facebook',
-      subtitle: language === 'ar' ? 'تصفح صفحتنا الرسمية على فيسبوك' : language === 'fr' ? 'Découvrez notre page Facebook' : 'Visit our official Facebook page',
-      value: 'Moryase Agency',
-      href: 'https://www.facebook.com',
+      subtitle: language === 'ar' ? 'غير متوفر حاليا على فيسبوك' : language === 'fr' ? 'Compte Facebook non disponible' : 'Facebook currently unavailable',
+      value: language === 'ar' ? 'غير متاح' : language === 'fr' ? 'Non disponible' : 'Unavailable',
       icon: Facebook,
       gradient: 'from-blue-600 to-indigo-600',
       textColor: 'text-blue-500',
@@ -49,8 +46,8 @@ export default function Contact() {
       id: 'email',
       name: 'Email',
       subtitle: language === 'ar' ? 'أرسل لنا تفاصيل مشروعك عبر البريد' : language === 'fr' ? 'Écrivez-nous par courrier électronique' : 'Send us your project details by mail',
-      value: 'mouradmohammedyahiaoui@gmail.com',
-      href: 'mailto:mouradmohammedyahiaoui@gmail.com',
+      value: 'deev.houuse@gmail.com',
+      href: 'mailto:deev.houuse@gmail.com',
       icon: Mail,
       gradient: 'from-indigo-600 to-purple-500',
       textColor: 'text-indigo-400',
@@ -105,10 +102,10 @@ export default function Contact() {
               </h3>
               <p className={`text-sm leading-relaxed mb-6 ${isDark ? 'text-zinc-400' : 'text-zinc-650'}`}>
                 {language === 'ar' 
-                  ? 'اختر وسيلة التواصل التي تفضلها من بين الخيارات المتاحة، وسيقوم مبرمجو ومصممو وكالة moryase بالرد عليكم مباشرة للتخطيط لمشروعكم الرقمي القادم.'
+                  ? 'اختر وسيلة التواصل التي تفضلها من بين الخيارات المتاحة، وسيقوم مبرمجو ومصممو وكالة Devhouse بالرد عليكم مباشرة للتخطيط لمشروعكم الرقمي القادم.'
                   : language === 'fr'
-                  ? 'Choisissez le moyen de communication qui vous convient. Les développeurs et designers de l\'agence moryase vous répondront directement pour concevoir votre futur produit digital.'
-                  : 'Select your preferred direct messaging channel below. The developers and designers of moryase agency will respond directly to craft your next digital project.'}
+                  ? 'Choisissez le moyen de communication qui vous convient. Les développeurs et designers de l\'agence Devhouse vous répondront directement pour concevoir votre futur produit digital.'
+                  : 'Select your preferred direct messaging channel below. The developers and designers of Devhouse agency will respond directly to craft your next digital project.'}
               </p>
               
               <div className="pt-4 border-t border-zinc-200/10 dark:border-zinc-800/10 text-xs text-zinc-500 space-y-2">
@@ -123,17 +120,16 @@ export default function Contact() {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
               {channels.map((ch, index) => {
                 const IconComponent = ch.icon;
+                const Wrapper = ch.href ? motion.a : motion.div;
                 return (
-                  <motion.a
+                  <Wrapper
                     key={ch.id}
-                    href={ch.href}
-                    target="_blank"
-                    rel="noreferrer"
+                    {...(ch.href ? { href: ch.href, target: '_blank', rel: 'noreferrer' } : {})}
                     initial={{ opacity: 0, y: 15 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.5, delay: index * 0.08 }}
-                    className={`block p-6 rounded-3xl border transition-all text-left relative overflow-hidden group hover:scale-[1.01] ${
+                    className={`block p-6 rounded-3xl border transition-all text-left relative overflow-hidden group ${
                       isDark
                         ? 'bg-zinc-950/40 border-zinc-855 hover:border-zinc-700/80 hover:bg-zinc-950 shadow-2xl'
                         : 'bg-white border-zinc-200/80 hover:border-zinc-300/80 shadow-sm hover:shadow-md'
@@ -147,10 +143,16 @@ export default function Contact() {
                         <div className={`p-3 rounded-2xl ${ch.bgColor} ${ch.textColor} ${ch.borderColor} border`}>
                           <IconComponent className="h-6 w-6" />
                         </div>
-                        <div className="opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-0.5 text-xs text-indigo-500 font-bold font-mono">
-                          <span>OPEN</span>
-                          <ArrowUpRight className="h-4 w-4" />
-                        </div>
+                        {ch.href ? (
+                          <div className="opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-0.5 text-xs text-indigo-500 font-bold font-mono">
+                            <span>OPEN</span>
+                            <ArrowUpRight className="h-4 w-4" />
+                          </div>
+                        ) : (
+                          <div className="text-xs text-zinc-400 font-bold font-mono">
+                            {language === 'ar' ? 'غير متوفر' : language === 'fr' ? 'Non disponible' : 'Unavailable'}
+                          </div>
+                        )}
                       </div>
 
                       <div className="space-y-1">
@@ -168,7 +170,7 @@ export default function Contact() {
                         </span>
                       </div>
                     </div>
-                  </motion.a>
+                  </Wrapper>
                 );
               })}
             </div>

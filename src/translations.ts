@@ -142,7 +142,7 @@ export const translations: Record<Language, TranslationSet> = {
     footer: {
       description: 'Nous sommes une agence de développeurs chevronnés et de designers professionnels. Nous construisons des sites web, applications mobiles, logiciels performants et menus QR codes.',
       madeWith: 'Conçu avec passion par l\'agence',
-      rights: 'Tous droits réservés, Moryase Digital Premium.'
+      rights: 'Tous droits réservés, Devhouse Digital Premium.'
     }
   },
   ar: {
@@ -286,7 +286,7 @@ export const translations: Record<Language, TranslationSet> = {
     footer: {
       description: 'نحن وكالة رقمية راقية نضم مبرمجين ومصممين محترفين. نصمم ونطور مواقع إنترنت، تطبيقات موبايل، برمجيات مخصصة (Logiciels) وقوائم طعام تفاعلية.',
       madeWith: 'صُنع بكل حب وشغف من فريق عمل الوكالة',
-      rights: 'جميع الحقوق محفوظة، وكالة Moryase الرقمية الفاخرة.'
+      rights: 'جميع الحقوق محفوظة، وكالة Devhouse الرقمية الفاخرة.'
     }
   },
   en: {
@@ -430,7 +430,7 @@ export const translations: Record<Language, TranslationSet> = {
     footer: {
       description: 'We are a premier digital agency consisting of expert developers and professional designers. We deliver top-tier websites, mobile applications, customized logiciels, and restaurant QR menu solutions.',
       madeWith: 'Concocted with immense passion by the agency',
-      rights: 'All rights reserved, Moryase Digital.'
+      rights: 'All rights reserved, Devhouse Digital.'
     }
   }
 };

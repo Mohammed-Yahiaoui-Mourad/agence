@@ -47,7 +47,7 @@ export default function Footer() {
                 Ω
               </div>
               <span className="font-sans font-bold text-lg tracking-tight bg-gradient-to-r from-zinc-900 to-zinc-600 dark:from-white dark:to-zinc-400 bg-clip-text text-transparent">
-                moryase<span className="text-indigo-500">.</span>
+                Devhouse<span className="text-indigo-500">.</span>
               </span>
             </div>
             <p className="text-xs leading-relaxed max-w-sm">
@@ -82,9 +82,9 @@ export default function Footer() {
             <div className="text-xs space-y-2">
               <div>Oran, Algeria</div>
               <div className="flex items-center gap-2.5 mt-4">
-                <a href="https://www.instagram.com/mourad_med_yahiaoui?igsh=YzljYTk1ODg3Zg==" target="_blank" rel="noreferrer" className="hover:text-indigo-500 transition-colors">
+                <span className="hover:text-indigo-500 transition-colors">
                   <Instagram className="h-4.5 w-4.5" />
-                </a>
+                </span>
                 <a href="https://linkedin.com" target="_blank" rel="noreferrer" className="hover:text-indigo-500 transition-colors">
                   <Linkedin className="h-4.5 w-4.5" />
                 </a>
@@ -102,7 +102,7 @@ export default function Footer() {
         {/* Bottom copyright statement */}
         <div className="pt-8 border-t border-zinc-200/5 dark:border-zinc-850/5 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px]">
           <div>
-            &copy; {new Date().getFullYear()} moryase. {t.footer.rights}
+            &copy; {new Date().getFullYear()} Devhouse. {t.footer.rights}
           </div>
           <div className="flex items-center gap-1">
             <span>{t.footer.madeWith}</span>

@@ -135,7 +135,7 @@ export default function QrMenuDemo() {
                 {/* Decorative border brackets */}
                 <div className="absolute -inset-2 border-2 border-indigo-500/30 rounded-2xl pointer-events-none scale-95 opacity-50" />
                 
-                {/* Simulated Custom Premium Stylised QR Code with moryase branding */}
+                {/* Simulated Custom Premium Stylised QR Code with Devhouse branding */}
                 <div className="p-4 bg-white rounded-2xl shadow-xl border border-zinc-100 relative group overflow-hidden">
                   <div className="absolute -inset-10 bg-gradient-to-r from-blue-500/10 to-purple-500/10 opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none" />
                   
@@ -156,7 +156,7 @@ export default function QrMenuDemo() {
                     <path d="M4 38h12M24 38h8M4 46h8M18 46h14M4 54h6M18 54h8M4 62h14M24 62h8" stroke="currentColor" strokeWidth="4" strokeLinecap="round" />
                     <path d="M38 38h4v12h6M48 38h12v4M38 58h14M44 68h8v12M38 78h4" stroke="currentColor" strokeWidth="4" strokeLinecap="round" />
                     <path d="M58 48h10M58 58h4M58 68h14M58 78h8" stroke="currentColor" strokeWidth="4" strokeLinecap="round" />
-                    {/* Embedded moryase heart logo in center */}
+                    {/* Embedded Devhouse heart logo in center */}
                     <rect x="42" y="42" width="16" height="16" fill="white" rx="3" />
                     <circle cx="50" cy="50" r="5" fill="#4f46e5" />
                   </svg>

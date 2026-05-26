@@ -56,7 +56,7 @@ export default function About() {
           >
             <Award className="h-5 w-5 text-indigo-500" />
             <span className="text-sm font-bold uppercase tracking-widest text-indigo-500">
-              Moryase Tech Craft
+              Devhouse Tech Craft
             </span>
           </motion.div>
           <motion.h2
